@@ -52,7 +52,7 @@ Páginas de alta conversión para campañas y marketing, con carga rápida y dis
 | Proyecto | Qué es | Stack | Enlace |
 |---|---|---|---|
 | **CalculaPerú** | Portal con 25 calculadoras laborales, tributarias, comerciales y financieras con parámetros 2026 de SUNAT, MTPE, SBS y BCRP, guías paso a paso y metodología normativa. Publicado y en uso. | TypeScript | [calculaperu.com.pe](https://www.calculaperu.com.pe/) · [Repo](https://github.com/JonathanRAD/CalculadoraPeru) |
-| **Minimarket Rujel, POS y gestión** | Punto de venta y administración completa: productos, categorías, ofertas, clientes y fiados, proveedores, compras, historial de ventas, inventario y kardex, turnos de caja y reportes. Publicado en Vercel. | TypeScript | En producción |
+| **Minimarket Rujel, POS y gestión** | Punto de venta y administración completa: productos, categorías, ofertas, clientes y fiados, proveedores, compras, historial de ventas, inventario y kardex, turnos de caja y reportes. Publicado en Vercel. | TypeScript | Proyecto privado |
 | **ERP Clínica General** | Sistema de gestión para clínica con frontend y backend separados. | TypeScript · Java | [Repo frontend](https://github.com/JonathanRAD/Frontend-ClinicaGeneral) |
 | **Aula Virtual EduAula** | Plataforma educativa con frontend y backend separados, proyecto Capstone. | TypeScript | [Repo](https://github.com/UturuncoAaron/eduaula) |
 | **Sonrisa Plena** | Aplicación web con frontend y backend separados. | TypeScript · Java | [Frontend](https://github.com/JonathanRAD/frontend-sonrisa-plena-app) · [Backend](https://github.com/JonathanRAD/backend-sonrisa-plena-app) |
