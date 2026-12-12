@@ -76,6 +76,6 @@ Páginas de alta conversión para campañas y marketing, con carga rápida y dis
 
 **¿Tienes un proyecto en mente? Escríbeme y lo cotizamos.**
 
-[tu WhatsApp o correo aquí]
+WhatsApp: [+51 913 544 715](https://wa.me/51913544715)
 
 </div>
